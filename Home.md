@@ -1,2 +1,2 @@
 Welcome to the cygnus-project wiki!
-![Cygnus 8-bit Icon](https://drive.google.com/file/d/1ckVbbZwec2bHxsbBD5MA7xCL8_2eSfD8/view?usp=sharing)
+![Cygnus 8-bit Icon](https://1drv.ms/i/s!Aio_xBuDHdBV1yHJj-T2sGcZDTaE?e=whebhx)
